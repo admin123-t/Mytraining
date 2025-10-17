@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-09T20:58:09 IST" name="Default suite" finished-at="2025-08-09T20:58:13 IST" duration-ms="3987">
+    <groups>
+    </groups>
+    <test started-at="2025-08-09T20:58:09 IST" name="Default test" finished-at="2025-08-09T20:58:13 IST" duration-ms="3987">
+      <class name="day3.PathandQueryParameter">
+        <test-method signature="pathandquery()[pri:0, instance:day3.PathandQueryParameter@459e9125]" started-at="2025-08-09T20:58:09 IST" name="pathandquery" finished-at="2025-08-09T20:58:13 IST" duration-ms="3793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pathandquery -->
+      </class> <!-- day3.PathandQueryParameter -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

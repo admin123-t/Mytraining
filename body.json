@@ -1,0 +1,11 @@
+{
+
+     "name": "Scott",
+     "age": 15,
+     "grade": "9th",
+     "subjects": [
+       "c",
+       "c++",
+       "c#"
+     ]
+   }
